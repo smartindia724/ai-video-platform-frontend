@@ -1,0 +1,5 @@
+{
+  "name": "AI Video Generation Platform",
+  "description": "Phase 1 MVP: Upload an image, enter a prompt, and generate a video using the Veo model.",
+  "requestFramePermissions": []
+}
